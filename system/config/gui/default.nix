@@ -34,6 +34,8 @@ in {
       enable = true;
       configPath = ".mozilla/firefox";
       # configPath = "${config.xdg.configHome}/mozilla/firefox"; # the better option but needs to move stuff from home to config
+      # Default browser is handled by link-router, never nag about it (applies to all profiles)
+      policies.DontCheckDefaultBrowser = true;
       profiles = {
         deepjump = import ./ff-deepjump.nix {inherit pkgs;};
         private = import ./ff-private.nix {inherit pkgs;};
