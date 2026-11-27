@@ -23,7 +23,8 @@
         exec ${firefox} -P er --new-tab "$url" ;;
       youtube.com|*.youtube.com|youtu.be|\
       instagram.com|*.instagram.com|\
-      reddit.com|*.reddit.com)
+      reddit.com|*.reddit.com|\
+      signalcaptchas.org|*.signalcaptchas.org)
         exec ${firefox} -P private --new-tab "$url" ;;
       *)
         exec ${qutebrowser} "$url" ;;

@@ -51,6 +51,10 @@
                 name = "our world in data";
                 url = "https://ourworldindata.org/";
               }
+              {
+                name = "poligraph";
+                url = "https://poligraph.fr/";
+              }
             ];
           }
         ];
