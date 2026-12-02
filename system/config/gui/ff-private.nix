@@ -41,6 +41,10 @@
             url = "https://adherents.acpsgestion.com";
           }
           {
+            name = "element";
+            url = "https://app.element.io/";
+          }
+          {
             name = "misc";
             bookmarks = [
               {

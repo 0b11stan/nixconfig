@@ -11,7 +11,7 @@ in
     android-file-transfer
     android-tools
     appimage-run
-    # (azure-cli.withExtensions [azure-cli-extensions.ssh])
+    (azure-cli.withExtensions [azure-cli-extensions.ssh])
     bat
     bemenu
     bindfs
