@@ -29,7 +29,13 @@
     hosts = {
       "192.168.1.242" = ["zion.tic.sh" "shynet.zion.tic.sh"];
     };
-    networkmanager.enable = true;
+    networkmanager = {
+      enable = true;
+      # new random MAC on every connection activation (so at least each boot)
+      wifi.macAddress = "random";
+      ethernet.macAddress = "random";
+      wifi.scanRandMacAddress = true;
+    };
     useDHCP = lib.mkDefault true;
     extraHosts = ""; # instead use : sudo dnsmasq --server 1.1.1.1 -A /...domain.../...ip...
     firewall = {
