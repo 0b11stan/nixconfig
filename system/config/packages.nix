@@ -34,6 +34,7 @@ in
     frida-tools
     gcc
     gimp
+    glab
     gnumake
     go-task
     gource
